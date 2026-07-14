@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "LmsData": {
+      "title": "LmsData",
+      "description": "LMS Data storage document",
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "description": "The list of items in this global collection"
+        }
+      },
+      "required": ["list"]
+    }
+  },
+  "firestore": {
+    "lms_data/{documentId}": {
+      "schema": "LmsData",
+      "description": "LMS Data document for different tables like admins, teachers, students, groups, tests, writings, grammars, test_results, submitted_tests"
+    }
+  }
+}
